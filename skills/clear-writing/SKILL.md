@@ -1,6 +1,6 @@
 ---
 name: clear-writing
-description: Use when writing anything a person will read: a reply, status update, report, document, issue, comment, pull request or commit message. Also use when a reader says the writing is hard to follow, too long, too technical or vague.
+description: Use when writing anything a person will read, such as a reply, status update, report, document, issue, comment, pull request or commit message. Also use when a reader says the writing is hard to follow, too long, too technical or vague.
 ---
 
 # Clear writing
