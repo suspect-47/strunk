@@ -1,0 +1,10 @@
+{
+  "name": "strunk",
+  "description": "Clear-writing skill for coding agents: the answer first, technical things in plain English, short replies that are easy to scan.",
+  "version": "1.0.0",
+  "author": { "name": "suspect-47" },
+  "homepage": "https://github.com/suspect-47/strunk",
+  "repository": "https://github.com/suspect-47/strunk",
+  "license": "MIT",
+  "keywords": ["clear-writing", "plain-english", "plain-language", "concise", "adhd", "technical-writing", "skills"]
+}

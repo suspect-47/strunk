@@ -1,0 +1,11 @@
+{
+  "name": "strunk",
+  "owner": { "name": "suspect-47" },
+  "plugins": [
+    {
+      "name": "strunk",
+      "source": "./",
+      "description": "Clear-writing skill for coding agents: the answer first, technical things in plain English, short replies that are easy to scan."
+    }
+  ]
+}
